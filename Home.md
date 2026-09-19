@@ -3,8 +3,6 @@
 > **Astra** - Agentic Astrophotography Processing Pipeline for the DWARFLab Dwarf Mini.
 > 100% local, Python-native, deterministic. This wiki bundles two references:
 
-> **Project Status (v1.11):** Astra is in active development (Alpha). Core functionality is stable and production-ready for astrophotography workflows, but features and behavior may change before v1.0 release.
-
 ## Quickstart
 
 New here? Start with the pipeline quickstart:
@@ -12,8 +10,6 @@ New here? Start with the pipeline quickstart:
 - **[Quickstart](01-quickstart)** - install, astra init, first astra process run
 - [CLI Reference](03-cli-reference) - all subcommands and flags
 - [Configuration](04-configuration) - layered config, presets, env
-
-> **Preview images note:** Example images in the repository and documentation are quick-look previews only—asinh-stretched JPG exports, often from smoke-test runs with limited frames (noisy). Colors may be uncalibrated (e.g., green cast without photometric calibration). These are for demonstration; for publication-quality results, use the canonical linear FITS output with your own post-processing workflow.
 
 ## Handbook (Dwarf mini + Siril 1.4.4)
 

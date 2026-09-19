@@ -6,7 +6,7 @@ _37 chapters - Dwarf mini + Siril 1.4.4 Best Practices_
 
 - [01 – Introduction](01-Introduction)
 - [02 – Fundamentals](02-Fundamentals)
-- [03 – Dwarf mini Best Practices (formerly dwarf3)](03-Dwarf-mini-Best-Practices)
+- [03 – Dwarf mini Best Practices](03-Dwarf-mini-Best-Practices)
 - [04 – Siril 1.4.4 Reference](04-Siril-Reference)
 - [Workflow 05 – Galaxies](05-Galaxies)
 - [Workflow 06 – Emission Nebulae](06-Emission-Nebulae)
@@ -33,7 +33,7 @@ _37 chapters - Dwarf mini + Siril 1.4.4 Best Practices_
 - [Chapter 27 – Astrophotography Data Management](27-Astrophotography-Data-Management)
 - [Chapter 28 – Advanced Techniques](28-Advanced-Techniques)
 - [Chapter 29 – Siril Quick Checklist](29-Siril-Quick-Checklist)
-- [30 – Dwarf mini Pre-Night Imaging Checklist (formerly dwarf3)](30-Dwarf-mini-Pre-Night-Imaging-Checklist)
+- [30 – Dwarf mini Pre-Night Imaging Checklist](30-Dwarf-mini-Pre-Night-Imaging-Checklist)
 - [Chapter 31 – Target Selection by Season](31-Target-Selection-by-Season)
 - [Chapter 32 – Astrophotography Glossary](32-Astrophotography-Glossary)
 - [Chapter 33 – Final Dwarf mini + Siril 1.4.4 Reference Parameters](33-Final-Dwarf-mini-Siril-Reference-Parameters)
